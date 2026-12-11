@@ -1,0 +1,13 @@
+# Simplest HTTPS: Caddy gets and renews a free Let's Encrypt certificate automatically.
+# 1) Point your domain's DNS to the server.  2) Replace yourdomain.com.  3) Run: caddy run --config Caddyfile
+yourdomain.com {
+  encode gzip
+  handle /api/* {
+    reverse_proxy localhost:5000
+  }
+  handle {
+    root * /var/www/swasthya-setu      # the contents of client/dist (npm run build)
+    try_files {path} /index.html
+    file_server
+  }
+}

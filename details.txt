@@ -1,0 +1,28 @@
+Rajesh Sharma (Admin)	admin	9000000003	Admin@123
+
+Doctors (Password: Doctor@123)
+#	Name	Username	Mobile	Facility	Assigned Health Worker
+d1	Dr. Anjali Rao	dranjali	9000000004	Sai Care Clinic	ramesh (hw1)
+d2	Dr. Karthik Menon	drkarthik	9000000032	Keesara CHC	kavitha (hw2)
+d3	Dr. Sneha Kulkarni	drsneha	9000000033	Ghatkesar PHC	mahesh (hw3)
+d4	Dr. Arjun Patel	drarjun	9000000034	Medchal Civil Hospital	rekha (hw4)
+d5	Dr. Divya Krishnan	drdivya	9000000035	Alwal Health Centre	srinivas (hw5)
+
+
+
+Health Workers (Password: Worker@123)
+#	Name	Username	Mobile	Facility	Mapped Doctor
+hw1	Ramesh Kumar (ASHA)	ramesh	9000000002	PHC Shamirpet	dranjali (d1)
+hw2	Kavitha Devi (ANM)	kavitha	9000000022	PHC Keesara	drkarthik (d2)
+hw3	Mahesh Yadav (ASHA)	mahesh	9000000023	PHC Ghatkesar	drsneha (d3)
+hw4	Rekha Kumari (ASHA)	rekha	9000000024	PHC Medchal	drarjun (d4)
+hw5	Srinivas Rao (MPW)	srinivas	9000000025	PHC Alwal	drdivya (d5)
+
+
+Patients (Password: Patient@123)
+#	Name	Username	Mobile	Assigned Health Worker	Mapped Doctor
+p1	Lakshmi Devi	lakshmi	9000000001	ramesh (hw1)	dranjali (d1)
+p2	Sunita Kumari	sunita	9000000011	ramesh (hw1)	dranjali (d1)
+p3	Murugan S.	murugan	9000000012	ramesh (hw1)	dranjali (d1)
+p4	Radha Bai	radha	9000000013	kavitha (hw2)	drkarthik (d2)
+p5	Venkatesh G.	venkat	9000000014	kavitha (hw2)	drkarthik (d2)

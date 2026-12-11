@@ -1,0 +1,59 @@
+{
+  "id": "/?source=pwa",
+  "name": "Swasthya Setu - AI-Driven Rural Healthcare Platform",
+  "short_name": "Swasthya Setu",
+  "description": "AI-Driven Healthcare Assistance Platform for Rural Communities with Multilingual Medical Communication Support, Handwriting OCR, Symptom Triage, and 108 Emergency Dispatch.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F3F8FA",
+  "theme_color": "#002a22",
+  "categories": ["medical", "health", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan Prescription",
+      "short_name": "Scan Rx",
+      "url": "/app/documents",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Symptom Checker",
+      "short_name": "Symptoms",
+      "url": "/app/symptoms",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Emergency 108",
+      "short_name": "Emergency",
+      "url": "/app/emergency",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

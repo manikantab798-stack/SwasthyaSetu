@@ -1,0 +1,186 @@
+{
+ "end_to_end": {
+  "all": {
+   "documents": 60,
+   "document type correct": 1.0,
+   "medicine names found (recall)": 0.9833333333333334,
+   "medicine precision (no invented medicines)": 0.9916666666666666,
+   "dose correct": 0.9703703703703703,
+   "schedule times correct": 0.9851851851851852,
+   "food timing correct": 1.0,
+   "days correct": 0.9777777777777777,
+   "medicine fully correct": 0.9407407407407408,
+   "conditions exactly right": 1.0,
+   "follow-up days correct": 1.0,
+   "advice lines found": 1.0,
+   "advice lines translated by rules": 0.9833333333333334,
+   "lab tests found": 0.9645238095238096,
+   "lab values exactly right": 0.9461904761904762,
+   "lab low/normal/high right": 0.9307142857142857,
+   "condition recall": 1.0,
+   "condition precision": 1.0,
+   "wrong lab flags (value read right, status wrong)": 2
+  },
+  "by_type": {
+   "Prescription": {
+    "documents": 20,
+    "document type correct": 1.0,
+    "medicine names found (recall)": 1.0,
+    "medicine precision (no invented medicines)": 1.0,
+    "dose correct": 0.961038961038961,
+    "schedule times correct": 1.0,
+    "food timing correct": 1.0,
+    "days correct": 0.987012987012987,
+    "medicine fully correct": 0.948051948051948,
+    "conditions exactly right": 1.0,
+    "follow-up days correct": 1.0,
+    "condition recall": 1.0,
+    "condition precision": 1.0
+   },
+   "Discharge summary": {
+    "documents": 20,
+    "document type correct": 1.0,
+    "medicine names found (recall)": 0.9666666666666666,
+    "medicine precision (no invented medicines)": 0.9833333333333334,
+    "dose correct": 0.9827586206896551,
+    "schedule times correct": 0.9655172413793104,
+    "food timing correct": 1.0,
+    "days correct": 0.9655172413793104,
+    "medicine fully correct": 0.9310344827586207,
+    "conditions exactly right": 1.0,
+    "follow-up days correct": 1.0,
+    "advice lines found": 1.0,
+    "advice lines translated by rules": 0.9833333333333334,
+    "condition recall": 1.0,
+    "condition precision": 1.0
+   },
+   "Medical report": {
+    "documents": 20,
+    "document type correct": 1.0,
+    "lab tests found": 0.9645238095238096,
+    "lab values exactly right": 0.9461904761904762,
+    "lab low/normal/high right": 0.9307142857142857,
+    "wrong lab flags (value read right, status wrong)": 2
+   }
+  },
+  "by_quality": {
+   "phone": {
+    "documents": 60,
+    "document type correct": 1.0,
+    "medicine names found (recall)": 0.9833333333333334,
+    "medicine precision (no invented medicines)": 0.9916666666666666,
+    "dose correct": 0.9703703703703703,
+    "schedule times correct": 0.9851851851851852,
+    "food timing correct": 1.0,
+    "days correct": 0.9777777777777777,
+    "medicine fully correct": 0.9407407407407408,
+    "conditions exactly right": 1.0,
+    "follow-up days correct": 1.0,
+    "advice lines found": 1.0,
+    "advice lines translated by rules": 0.9833333333333334,
+    "lab tests found": 0.9645238095238096,
+    "lab values exactly right": 0.9461904761904762,
+    "lab low/normal/high right": 0.9307142857142857,
+    "condition recall": 1.0,
+    "condition precision": 1.0,
+    "wrong lab flags (value read right, status wrong)": 2
+   }
+  }
+ },
+ "parser_only": {
+  "all": {
+   "documents": 60,
+   "document type correct": 1.0,
+   "medicine names found (recall)": 1.0,
+   "medicine precision (no invented medicines)": 1.0,
+   "dose correct": 1.0,
+   "schedule times correct": 1.0,
+   "food timing correct": 1.0,
+   "days correct": 1.0,
+   "medicine fully correct": 1.0,
+   "conditions exactly right": 1.0,
+   "follow-up days correct": 1.0,
+   "advice lines found": 1.0,
+   "advice lines translated by rules": 1.0,
+   "lab tests found": 1.0,
+   "lab values exactly right": 1.0,
+   "lab low/normal/high right": 1.0,
+   "condition recall": 1.0,
+   "condition precision": 1.0,
+   "wrong lab flags (value read right, status wrong)": 0
+  },
+  "by_type": {
+   "Prescription": {
+    "documents": 20,
+    "document type correct": 1.0,
+    "medicine names found (recall)": 1.0,
+    "medicine precision (no invented medicines)": 1.0,
+    "dose correct": 1.0,
+    "schedule times correct": 1.0,
+    "food timing correct": 1.0,
+    "days correct": 1.0,
+    "medicine fully correct": 1.0,
+    "conditions exactly right": 1.0,
+    "follow-up days correct": 1.0,
+    "condition recall": 1.0,
+    "condition precision": 1.0
+   },
+   "Discharge summary": {
+    "documents": 20,
+    "document type correct": 1.0,
+    "medicine names found (recall)": 1.0,
+    "medicine precision (no invented medicines)": 1.0,
+    "dose correct": 1.0,
+    "schedule times correct": 1.0,
+    "food timing correct": 1.0,
+    "days correct": 1.0,
+    "medicine fully correct": 1.0,
+    "conditions exactly right": 1.0,
+    "follow-up days correct": 1.0,
+    "advice lines found": 1.0,
+    "advice lines translated by rules": 1.0,
+    "condition recall": 1.0,
+    "condition precision": 1.0
+   },
+   "Medical report": {
+    "documents": 20,
+    "document type correct": 1.0,
+    "lab tests found": 1.0,
+    "lab values exactly right": 1.0,
+    "lab low/normal/high right": 1.0,
+    "wrong lab flags (value read right, status wrong)": 0
+   }
+  },
+  "by_quality": {
+   "phone": {
+    "documents": 60,
+    "document type correct": 1.0,
+    "medicine names found (recall)": 1.0,
+    "medicine precision (no invented medicines)": 1.0,
+    "dose correct": 1.0,
+    "schedule times correct": 1.0,
+    "food timing correct": 1.0,
+    "days correct": 1.0,
+    "medicine fully correct": 1.0,
+    "conditions exactly right": 1.0,
+    "follow-up days correct": 1.0,
+    "advice lines found": 1.0,
+    "advice lines translated by rules": 1.0,
+    "lab tests found": 1.0,
+    "lab values exactly right": 1.0,
+    "lab low/normal/high right": 1.0,
+    "condition recall": 1.0,
+    "condition precision": 1.0,
+    "wrong lab flags (value read right, status wrong)": 0
+   }
+  }
+ },
+ "ocr_text_similarity": {
+  "mean": 0.9504055465384302,
+  "by_quality": {
+   "clean": NaN,
+   "medium": NaN,
+   "phone": 0.9504055465384302
+  }
+ }
+}

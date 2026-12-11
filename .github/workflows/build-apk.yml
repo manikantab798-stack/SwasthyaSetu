@@ -1,0 +1,57 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      api_url:
+        description: "Optional backend API URL (e.g. https://your-api.onrender.com/api)"
+        required: false
+        default: ""
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Accept Android SDK Licenses
+        run: yes | sdkmanager --licenses || true
+
+      - name: Install client dependencies & build Capacitor assets
+        working-directory: client
+        env:
+          VITE_API_URL: ${{ github.event.inputs.api_url }}
+        run: |
+          npm ci
+          npm run cap:sync
+
+      - name: Build Debug APK
+        working-directory: client/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload Downloadable APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SwasthyaSetu-debug-apk
+          path: client/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
